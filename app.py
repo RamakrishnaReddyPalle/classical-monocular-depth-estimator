@@ -717,7 +717,7 @@ def render_report():
                 "Focal multiplier"
             ],
             "Value": [
-                "8 frames", "2000", "0.005", "5 px", "30",
+                "2 frames", "2000", "0.005", "5 px", "30",
                 "20", "15", "3 px", "1.5 px", "1.2"
             ]
         }
