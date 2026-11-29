@@ -13,11 +13,11 @@ OUTPUT_DIR = "data/output"
 
 # None keeps the original video resolution. 1280 is a reasonable starting point.
 PROCESS_WIDTH = None
-FRAME_GAP = 1
+FRAME_GAP = 3
 
 MAX_FEATURES = 2000
 QUALITY_LEVEL = 0.005
-MIN_DISTANCE = 5
+MIN_DISTANCE = 10
 FOCAL_MULTIPLIER = 1.2
 
 MIN_TRACKED_POINTS = 30
